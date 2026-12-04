@@ -19,10 +19,36 @@
 - 💻 Full stack web developer from **Perú** 🇵🇪 living in **Costa Rica** 🇨🇷
 - ⚛️ Frontend with **React, Next.js and Angular**; backend with **Node.js, Express, Prisma and Python**
 - 📱 I also build Android apps with **Kotlin** and **Java**
+- ☁️ I deploy on **Netlify** and **Linux VPS** servers, and I've administered **Microsoft 365** for a school
 - 🏆 I enjoy hackathons: turning an idea into a working prototype fast
 - 🌐 Portfolio (EN / ES): **[luisc68.github.io](https://luisc68.github.io)**
 - 📫 Reach me at **cernajose79@gmail.com**
 - 🕷️ Fun fact: I'm a huge Spider-Man fan, which is why my portfolio is a *web* developer's web :D
+
+---
+
+### 💼 Experience
+
+| Role | Company | Period |
+|---|---|---|
+| **Full Stack Developer, IT Support & Network Admin** | SynthraSolutions · Remote | Feb 2026 – Present |
+| **IT, Web & Accounting** | Centro Educativo Adventista de Monteverde ([ceam.ed.cr](https://ceam.ed.cr)) · Costa Rica | Feb 2024 – Jul 2026 |
+| **Frontend Developer** | Accompany Perú · Remote | Aug 2023 – Feb 2026 |
+| **Freelance Full Stack Developer** | Clients in Belize and Costa Rica · Remote | Sep 2023 – Present |
+
+### 🔒 Client & professional work
+
+These projects live in private repositories, so the code isn't public, but here's what they are:
+
+| Project | Client / context | Stack |
+|---|---|---|
+| **Grading system** with PDF report cards, principal & teacher roles | Providence SDA High School, Belize | React · TypeScript · Supabase (RLS) · Tailwind |
+| **School website** ([ceam.ed.cr](https://ceam.ed.cr)) + teacher attendance app | Centro Educativo Adventista de Monteverde | React · Netlify |
+| **Iglesia Saludable**: bilingual church-health platform with dashboards | Adventist churches | React · Node.js · JWT · Recharts |
+| **Preaching calendar 2026**: installable booking PWA | Church client | React · Supabase · PWA |
+| **Online store** with MercadoPago payments and smart search | Accompany Perú | React · MercadoPago SDK |
+| **Client web frontend** | SynthraSolutions client | React · TypeScript · Tailwind · Framer Motion |
+| **Business website** with rates and destinations | Belize Private Express Water Taxi | PHP · HTML · CSS · JS |
 
 ---
 
@@ -44,13 +70,13 @@
 **Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,angular,bootstrap" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,js,ts,react,nextjs,angular,bootstrap" alt="Frontend" />
 </p>
 
-**Backend & databases**
+**Backend, databases & cloud**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,python,flask,postgres,mysql,docker" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,python,flask,postgres,supabase,mysql,docker,netlify" alt="Backend" />
 </p>
 
 **Mobile & tools**
