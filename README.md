@@ -2,6 +2,7 @@
 ![MasterHead](https://glivera-team.com/wp-content/uploads/2019/11/fronend-blog.jpg)
 <h1 align="center">Hi 👋, I'm Jose Luis Cerna Huertas</h1>
 <h3 align="center">A passionate web developer from Perú living in Costa Rica</h3>
+<p align="center"><a href="https://luisc68.github.io" target="blank"><img src="https://img.shields.io/badge/Portfolio-luisc68.github.io-e4262f?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a></p>
 <img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/5ddf73ad3a205111cf8c686f687fc216c2946a75005718c8da5b837ad9de78c9/68747470733a2f2f7468756d62732e6766796361742e636f6d2f4576696c4e657874446576696c666973682d736d616c6c2e676966">
 
 <p align="left"> <a href="https://twitter.com/05_joseluis" target="blank"><img src="https://img.shields.io/twitter/follow/05_joseluis?logo=twitter&style=for-the-badge" alt="05_joseluis" /></a> </p>
@@ -11,6 +12,8 @@
 - 🔭 I’m currently working on [Doreads Backend](https://github.com/luisc68/doreads-backend)
 
 - 🌱 I’m currently learning **Cypress**
+
+- 🌐 Check out my portfolio at [luisc68.github.io](https://luisc68.github.io)
 
 - 👨‍💻 All of my projects are available at [https://github.com/luisc68](https://github.com/luisc68)
 
